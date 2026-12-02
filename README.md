@@ -1,4 +1,4 @@
-# 🎨 Experiment 12 – Drawing Basic Graphical Primitives
+# 🎨 Experiment 07 – Drawing Basic Graphical Primitives
 
 ## 🎯 Aim
 
