@@ -117,8 +117,8 @@ The application successfully displays the following graphical primitives:
 - 🟩 Rectangle
 - 🟩 Square
 - ➖ Line
+<img width="1003" height="513" alt="image" src="https://github.com/user-attachments/assets/cdfddc9e-371d-4410-a277-25b90a13e58e" />
 
-![Uploading image.png…]()
 
 
 ## ✅ Result
